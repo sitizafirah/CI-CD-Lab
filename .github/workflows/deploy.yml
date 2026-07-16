@@ -1,0 +1,28 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Display Files
+        run: ls -la
+
+      - name: Build
+        run: echo "Building project..."
+
+      - name: Test
+        run: echo "Running tests..."
+
+      - name: Deploy
+        run: echo "Deployment successful!!!!"
+
+        
